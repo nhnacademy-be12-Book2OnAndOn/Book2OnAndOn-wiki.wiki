@@ -5,7 +5,7 @@
 
 
 # Convention
-- [Code Convention](https://github.com/nhnacademy-be12-Book2OnAndOn/Book2OnAndOn-wiki/wiki/Convention)
+- [Code Convention](https://github.com/nhnacademy-be12-Book2OnAndOn/Book2OnAndOn-wiki/wiki/Code-Convention#code-convention)
 
 
 
