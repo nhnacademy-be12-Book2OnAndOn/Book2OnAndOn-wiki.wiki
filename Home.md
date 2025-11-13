@@ -6,6 +6,7 @@
 
 # Convention
 - [Code Convention](https://github.com/nhnacademy-be12-Book2OnAndOn/Book2OnAndOn-wiki/wiki/Code-Convention)
+- [Commit Convention](url)
 
 
 
