@@ -2,5 +2,5 @@
 * [11. 13 Daily Scrum ](https://github.com/nhnacademy-be12-Book2OnAndOn/Book2OnAndOn-wiki/wiki/11.13-Daily-Scrum)
 * [11. 14 Daily Scrum](https://github.com/nhnacademy-be12-Book2OnAndOn/Book2OnAndOn-wiki/wiki/11.-14-Daily-Scrum)
 * [11. 17 Daily Scrum](https://github.com/nhnacademy-be12-Book2OnAndOn/Book2OnAndOn-wiki/wiki/11.17(%EC%9B%94)-DailyScrum)
-* [11. 18 Daily Scrum](https://github.com/nhnacademy-be12-Book2OnAndOn/Book2OnAndOn-wiki/wiki/11.-14-Daily-Scrum)
-* [11. 19 Daily Scrum](https://github.com/nhnacademy-be12-Book2OnAndOn/Book2OnAndOn-wiki/wiki/11.-14-Daily-Scrum)
+* [11. 18 Daily Scrum](https://github.com/nhnacademy-be12-Book2OnAndOn/Book2OnAndOn-wiki/wiki/11.18(%ED%99%94)-DailyScrum)
+* [11. 19 Daily Scrum](https://github.com/nhnacademy-be12-Book2OnAndOn/Book2OnAndOn-wiki/wiki/11.19(%EC%88%98)-DailyScrum)
